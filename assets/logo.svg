@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-label="KelasSaku logo">
+  <rect width="720" height="200" rx="28" fill="#9A3412"/>
+  <g transform="translate(18 20)"><rect x="34" y="30" width="92" height="104" rx="16" fill="#FFFFFF"/><path d="M34 78 h92 l-12 34 a14 14 0 0 1 -13 9 H59 a14 14 0 0 1 -13 -9 Z" fill="#FDBA74"/><path d="M80 44 v22 M66 56 l14 14 14 -14" stroke="#9A3412" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="196" y="96" font-family="Inter, 'Plus Jakarta Sans', Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">KelasSaku</text>
+  <text x="198" y="136" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#FDBA74">Belajar tetap jalan, meski internet tidak.</text>
+</svg>
