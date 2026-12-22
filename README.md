@@ -6,7 +6,6 @@
 <p align="center"><strong>Belajar tetap jalan, meski internet tidak.</strong></p>
 <p align="center">
   <img alt="Status" src="https://img.shields.io/badge/status-planned%20wave%203-9A3412">
-  <img alt="Founder" src="https://img.shields.io/badge/founder-Abdulloh%20Hafidz-111827">
 </p>
 
 ## Status
@@ -76,10 +75,7 @@ Prinsip: rahasia hanya lewat environment variables (lihat `.env.example`, tanpa 
 | Tipografi | Headline: Plus Jakarta Sans tebal dan bersahabat. Body: Inter, ukuran besar agar terbaca di ponsel murah. |
 | Voice/tone | Sederhana, menyemangati, Bahasa Indonesia yang mudah dipahami pelajar dan orang tua. |
 
-## Founder
-
-Dibangun oleh **Abdulloh Hafidz** (Hafidz Dev) — full-stack developer & SEO dari Indonesia.
-Portfolio: [abdullohhafidz.web.id](https://abdullohhafidz.web.id)
+## Prinsip
 
 Produk ini bagian dari portofolio 10 produk yang dibangun bertahap dengan prinsip:
 produk benar-benar dipakai user nyata dulu, baru fitur dan credit menyusul.
